@@ -26,14 +26,14 @@ To write a Python program using OpenCV to perform morphological operations such 
 
 ### Step 6: Image Erosion
 
-Apply erosion using the created kernel.
-Remove pixels from the boundaries of foreground objects.
-Display the eroded image.
+* Apply erosion using the created kernel.
+* Remove pixels from the boundaries of foreground objects.
+* Display the eroded image.
 ### Step 7: Image Dilation
 
-Apply dilation using the same kernel.
-Add pixels to the boundaries of foreground objects.
-Display the dilated image.
+* Apply dilation using the same kernel.
+* Add pixels to the boundaries of foreground objects.
+* Display the dilated image.
 ### Step 8: Compare the original, eroded, and dilated images.
 
 ## Program :
